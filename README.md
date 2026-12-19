@@ -44,9 +44,13 @@ Graduate of UIC (University of Illinois Chicago), majoring in Information and De
 
 | Project | What it shows | Tools |
 |---------|---------------|-------|
-| [2026 FIFA World Cup Analysis](https://github.com/Ash7119/2026-FIFA-WC-Analysis) | Player and team performance analysis of the 2026 FIFA World Cup. *[Add one line on your key findings or methods]* | Python, Pandas, Matplotlib *(edit to match)* |
-| *[Next project]* | *Coming soon* | *[Tools]* |
-
+| [2026 FIFA World Cup Analysis](https://github.com/Ash7119/2026-FIFA-WC-Analysis) | *Coming soon* | Python, Pandas, Matplotlib, Numpy, Seaborn, Mplsoccer |
+| [2026 FIFA World Cup Analysis](https://github.com/Ash7119/2026-FIFA-World-Cup-Winner) | Performed exploratory data analysis and built a machine learning model predicting the 2026 FIFA World Cup winner; validated results and model performance | Python, NumPy, Pandas, XGBoost, Scikit-Learn, Matplotlib, Beautiful Soup  |
+| [2025 Formula 1 Season Top 3 Driver Analysis](https://github.com/Ash7119/2025-Formula-1-Season-Top-3-Drivers-Analysis) | Performed exploratory data analysis comparing Max Verstappen, Lando Norris and Oscar Piastri in the 2025 F1 Season | Python, Streamlit, FastF1, Plotly, Pandas  |
+| [WEC 2021 Analysis](https://github.com/Ash7119/WEC-2021-Analysis) | Performed exploratory data analysis of Hypercar class results in the 2021 World Endurance Championship |  Python, Plotly, Pandas  |
+| [Top 4 Soccer League Winners](https://github.com/Ash7119/Top-4-Soccer-League-Winners) | Performed exploratory data analysis and built models predicting 2025-2026 winners of four top soccer leagues; validated results and performance |  Python, Plotly, Pandas, NumPy, Scikit-Learn  |
+| [LaLiga 2023 2024 Season Analysis](https://github.com/Ash7119/LaLiga-2023-2024-Season-Analysis) | Performed exploratory data analysis and visualized top scorers, assists, clean sheets and team |  Pandas, Seaborn, Matplotlib  |
+| [F1 2022–2023 Circuit Analysis](https://github.com/Ash7119/F1-2022-2023-Circuit-Analysis) | Performed exploratory data analysis with SQL queries and visualized points by team, driver and grid position in Tableau |  SQL, Tableau  |
 ---
 
 # 🎓 Certifications
