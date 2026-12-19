@@ -51,8 +51,16 @@ Graduate of UIC (University of Illinois Chicago), majoring in Information and De
 
 # 🎓 Certifications
 
-- [Add certification, issuer, and date]
-- [Add certification, issuer, and date]
+- PCEP-30-02 : Certified Entry-Level Python Programmer-OpenEDG Python Institute
+- [CLE-10-01] CLE : C Certified Entry-Level Programmer-OpenEDG
+- Python for Data Science and Machine Learning Bootcamp-Udemy
+- The Complete SQL Bootcamp: Go from Zero to Hero-Udemy
+- Tableau Desktop Specialist-Tableau
+- Create Agents in Microsoft Copilot Studio-Microsoft
+- Alteryx Essentials-Alteryx
+- MATLAB Onramp-Mathworks
+- Simulink Onramp-Mathworks
+- Introduction to Generative AI-Google
 
 ---
 
